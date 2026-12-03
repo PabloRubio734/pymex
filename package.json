@@ -1,0 +1,45 @@
+{
+  "name": "pymex",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "check:functions": "cd supabase/functions && npx -y deno check --config deno.json recover-store/index.ts import-sales/index.ts",
+    "icons": "node scripts/icons.mjs",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "barcode-detector": "3.2.3",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "puppeteer-core": "^26.0.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "zxing-wasm": "3.1.6"
+  }
+}

@@ -1,0 +1,28 @@
+# Configuración de Supabase CLI para Pymex.
+project_id = "pymex"
+
+[api]
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "https://pymex-nine.vercel.app"
+additional_redirect_urls = ["https://*-pablo-ru-bio.vercel.app", "http://localhost:5173", "http://localhost:4173"]
+# Entrar sin correo ni contraseña: sesión anónima guardada en el dispositivo.
+enable_anonymous_sign_ins = true
+enable_signup = true
+
+[auth.rate_limit]
+# Limita la creación de sesiones anónimas por IP (frena abuso de registro/recuperación).
+anonymous_users = 30
+
+[functions.recover-store]
+verify_jwt = true
+
+[functions.import-sales]
+verify_jwt = true

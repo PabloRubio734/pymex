@@ -1,0 +1,10 @@
+# Nunca subir secretos ni artefactos locales a Vercel
+.env
+.env.*
+!.env.example
+node_modules
+dist
+tests/e2e/screens
+supabase/.temp
+supabase/.branches
+.vercel
